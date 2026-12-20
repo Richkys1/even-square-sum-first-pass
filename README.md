@@ -1,8 +1,8 @@
 # First-to-Pass Even-Square Sum
 
-![bounty](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c.svg)
-![rank](https://make.fun/badge/Richkys1/even-square-sum-first-pass/rank.svg)
-![reward](https://make.fun/badge/Richkys1/even-square-sum-first-pass/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c.svg)](https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c/Richkys1/even-square-sum-first-pass/rank.svg)](https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c/Richkys1/even-square-sum-first-pass/reward.svg)](https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c)
 
 Reads the single `/input/<id>.in` file — one line of space-separated
 integers, up to half a million of them and up to 1,000 digits each —
